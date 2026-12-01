@@ -20,7 +20,7 @@
 
 ## 安装
 
-1. 到本仓库的 [Releases](../../releases) 页面下载最新的 `静坐-冥想引导-vX.Y.Z.apk`。
+1. 到本仓库的 [Releases](https://github.com/jxjlfe/jingzuo-meditation/releases) 页面下载最新的 `静坐-冥想引导-vX.Y.Z.apk`。
 2. 传到安卓手机，点开安装。系统会提示"禁止安装未知来源应用"，允许浏览器或文件管理器的安装权限即可。
 3. 需要 Android 8.0（API 26）及以上。
 
