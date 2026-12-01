@@ -1,0 +1,28 @@
+# 签名密钥与密码 —— 绝不可提交
+keystore.jks
+*.jks
+*.keystore
+local.properties
+.env
+
+# 音频素材（Mixkit 许可不允许随源文件再分发，见 README）
+app/assets/audio/
+audio/src/
+audio/out/
+serve/
+
+# 构建产物
+build/
+out/
+*.apk
+*.aapt2
+*.dex
+*.class
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
